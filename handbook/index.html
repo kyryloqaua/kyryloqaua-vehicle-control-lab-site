@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c121c">
+  <meta name="description" content="A visual study guide to control system design, with worked examples, interactive plots, and a searchable glossary.">
+  <title>Control Atlas · Control System Design</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./content.js"></script>
+  <script defer src="./plots.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="shell">
+    <aside class="sidebar" id="navigation" aria-label="Site navigation">
+      <a class="brand" href="#overview" aria-label="Control Atlas overview">
+        <span class="brand-mark"><canvas id="brand-drawing" width="40" height="40" aria-hidden="true"></canvas></span>
+        <span>Control<span class="brand-accent">Atlas</span><small>DESIGN HANDBOOK</small></span>
+      </a>
+      <nav id="nav-links"></nav>
+      <div class="sidebar-bottom">
+        <div class="progress-heading"><span>Study progress</span><span id="progress-count"></span></div>
+        <div class="progress-track" id="progress-track" role="progressbar" aria-label="Topics completed" aria-valuemin="0" aria-valuemax="6" aria-valuenow="0"><span id="progress-bar"></span></div>
+        <p id="progress-note"></p>
+      </div>
+    </aside>
+    <div class="main-shell">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="icon-button menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="navigation"><span class="icon" aria-hidden="true">menu</span></button>
+          <nav class="breadcrumb" id="breadcrumb" aria-label="Breadcrumb"></nav>
+        </div>
+        <button id="search-open" class="search-trigger" type="button" aria-label="Search topics or terms" aria-haspopup="dialog"><span class="icon" aria-hidden="true">search</span><span>Search topics or terms</span><kbd id="shortcut" aria-hidden="true">Ctrl K</kbd></button>
+      </header>
+      <main id="main" tabindex="-1"></main>
+    </div>
+    <button class="nav-overlay" id="nav-overlay" type="button" tabindex="-1" aria-label="Close navigation"></button>
+  </div>
+  <dialog id="search-dialog" aria-label="Search the handbook">
+    <form method="dialog" class="search-box">
+      <span class="icon" aria-hidden="true">search</span>
+      <input type="search" id="site-query" placeholder="Search topics or definitions…" aria-label="Search topics or definitions" autocomplete="off" autofocus>
+      <button class="icon-button" type="submit" aria-label="Close search"><span class="icon" aria-hidden="true">close</span></button>
+    </form>
+    <div class="search-results" id="search-results"></div>
+  </dialog>
+</body>
+</html>
